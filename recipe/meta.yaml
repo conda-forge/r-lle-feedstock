@@ -3,7 +3,7 @@
 
 package:
   name: r-lle
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 13cafa6262cd67ba5d051b3b73d0978151c7521a32920566b99f21c27f3d9827
 
 build:
-  number: 1007
+  number: 1008
   noarch: generic
   rpaths:
     - lib/R/lib/
